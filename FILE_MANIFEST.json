@@ -1,0 +1,122 @@
+[
+  {
+    "path": "PUBLIC_RELEASE_CHECKLIST.md",
+    "size_bytes": 1445,
+    "sha256": "e92b5d6dcf355ce19f69c95d37a52407fdc395055d6623d976607b0a6e48828d"
+  },
+  {
+    "path": "README.md",
+    "size_bytes": 5313,
+    "sha256": "8668ffb45bd291591feed6cce955b0f58e6934321e8b744e66e4e66e598411c2"
+  },
+  {
+    "path": "assets/real-ui/01_dashboard.jpg",
+    "size_bytes": 144060,
+    "sha256": "80017de996610cf54aa03d9a9a194416b1547f63661791c162ec3aceafb0b390"
+  },
+  {
+    "path": "assets/real-ui/02_admin_accounts.jpg",
+    "size_bytes": 103856,
+    "sha256": "d43f7151781851f1f6a3ddc773dc761488aedbe206cdd75173d43ec44eb049f9"
+  },
+  {
+    "path": "assets/real-ui/03_merchants.jpg",
+    "size_bytes": 122966,
+    "sha256": "c98d575c0a561ee7aa2c11f39e5c0fdda11bc4e1ec9b9238a3a8b39ace9479d7"
+  },
+  {
+    "path": "assets/real-ui/04_booking_settings.jpg",
+    "size_bytes": 124779,
+    "sha256": "b15526b88ae0479c9938a9ab3d33dda7096b23d2d095d49910034c5f059dfd83"
+  },
+  {
+    "path": "assets/real-ui/05_orders.jpg",
+    "size_bytes": 132592,
+    "sha256": "6c1409c406bbb8a1da51873cffa016c9068e25ade83dc1238bb10a3c3fb33d98"
+  },
+  {
+    "path": "assets/real-ui/06_refunds.jpg",
+    "size_bytes": 127638,
+    "sha256": "0360168e86eb3eaf92c860e647449e121fb234f02382e10712e0972b72f667a1"
+  },
+  {
+    "path": "assets/real-ui/07_points_accounts.jpg",
+    "size_bytes": 113636,
+    "sha256": "55f7e7438c9617d7187b9d530b7382b8ccf9142121145a41785150abf76bebb2"
+  },
+  {
+    "path": "assets/real-ui/08_assisted_verification.jpg",
+    "size_bytes": 110245,
+    "sha256": "05381cda146b148f7cc04ca4799a377425654a14bdd2b932696aae53f816cae7"
+  },
+  {
+    "path": "demo-data/README.md",
+    "size_bytes": 474,
+    "sha256": "fdfaf613e43f817b4c68e52a14f23b8cb0b43f625f8fa1282c18cf8872d4696c"
+  },
+  {
+    "path": "diagrams/administration-workflow.png",
+    "size_bytes": 46679,
+    "sha256": "7af0475222aa57c03b0f9ca31874361a49b77b579b9fbf7b7bf3cb7ff40cb8c4"
+  },
+  {
+    "path": "diagrams/administration-workflow.svg",
+    "size_bytes": 2433,
+    "sha256": "dd5366f3ff0be84ae22f76d3051befefb73e4fbb12c1f62d43546dcf5591c784"
+  },
+  {
+    "path": "diagrams/booking-workflow.png",
+    "size_bytes": 53136,
+    "sha256": "ae020976652f5049169d399bf9da9a214972cc09bcfd7947b9b9e4212186379a"
+  },
+  {
+    "path": "diagrams/booking-workflow.svg",
+    "size_bytes": 3056,
+    "sha256": "03ff8cc2f420f5b18e84820b8e8748feea6122e0b89096657f4fc119831d9205"
+  },
+  {
+    "path": "diagrams/order-workflow.png",
+    "size_bytes": 47063,
+    "sha256": "f8805f63299ea17a3ff408adfe195e7ad773e5294fee6f9a43a18e5c5baa26c4"
+  },
+  {
+    "path": "diagrams/order-workflow.svg",
+    "size_bytes": 2939,
+    "sha256": "68c10f1d51119ef02c157282b32046a4fbf4f6500bd2fd559322565973505e28"
+  },
+  {
+    "path": "diagrams/system-overview.png",
+    "size_bytes": 55207,
+    "sha256": "0aeaefeda8435613f2bd5b611d49c2ef9431042628fd01178173e0fba90dd8cd"
+  },
+  {
+    "path": "diagrams/system-overview.svg",
+    "size_bytes": 2900,
+    "sha256": "7d92c33f7ed7cc0997f775998982007a6d5b03c0148c13952847e71e69166ae6"
+  },
+  {
+    "path": "docs/capture-scope-and-limitations.md",
+    "size_bytes": 1679,
+    "sha256": "f72b42ee03428bf58dc931dc10aaf17e696cedeac1e786d2f21aafecbfe2ab10"
+  },
+  {
+    "path": "docs/features-and-scope.md",
+    "size_bytes": 1035,
+    "sha256": "bde3867bcd5355f3c0c6130108dc2878ad912357f9dc7595fef17b6e92bfdc17"
+  },
+  {
+    "path": "docs/image-captions.md",
+    "size_bytes": 2873,
+    "sha256": "9ef90971e9960e50029c7e93d0f8cc51e4ebb92ace479c7cd0b02f0ab2c8baca"
+  },
+  {
+    "path": "docs/project-overview.md",
+    "size_bytes": 1118,
+    "sha256": "7f134a3a0462e49bb8f144f18852ce1230e4d21544184c96d1f8c2015498cd1b"
+  },
+  {
+    "path": "docs/technology-overview.md",
+    "size_bytes": 546,
+    "sha256": "2d37b4ce13f6174898416377efdc7110f528e0608229e1e969dd6eb2efa47138"
+  }
+]
